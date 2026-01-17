@@ -1,0 +1,46 @@
+body {
+  background: #f8f9fa;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+.logo {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.tagline {
+  opacity: 0.9;
+}
+
+/* Answer box */
+.answer-box {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+/* Footer */
+.footer {
+  background: linear-gradient(135deg, #764ba2, #667eea);
+  color: white;
+}
+
+.footer a {
+  color: #ffd369;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}

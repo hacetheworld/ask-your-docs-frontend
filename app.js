@@ -1,4 +1,4 @@
-const BACKEND_URL = "http://localhost:3000";
+const BACKEND_URL = "https://ask-your-docs-backend.onrender.com";
 // change to deployed backend URL later
 
 async function uploadDoc() {
@@ -47,7 +47,7 @@ async function askQuestion() {
 
     const data = await res.json();
     // debugger;
-    answerText.textContent = data.context;
+    answerText.textContent = data.answer;
   } catch (err) {
     answerText.textContent = "Something went wrong.";
   }
